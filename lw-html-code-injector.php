@@ -30,11 +30,11 @@ if ( ! defined( 'LWHCI_ENABLE_BODY_FALLBACK' ) ) {
 
 class LW_HTML_Code_Injector {
 
-	const META_KEY_HEAD  = '_lLWHCI_head_code';
-	const META_KEY_BODY  = '_lLWHCI_body_code';
-	const META_KEY_LOG   = '_lLWHCI_meta_log';
-	const NONCE_KEY      = '_lLWHCI_nonce';
-	const META_BOX_ID    = 'LWHCI_meta_box';
+	const META_KEY_HEAD  = '_lwhci_head_code';
+	const META_KEY_BODY  = '_lwhci_body_code';
+	const META_KEY_LOG   = '_lwhci_meta_log';
+	const NONCE_KEY      = '_lwhci_nonce';
+	const META_BOX_ID    = 'lwhci_meta_box';
 
 	public function __construct() {
 		add_action( 'add_meta_boxes', array( $this, 'add_meta_boxes' ) );
